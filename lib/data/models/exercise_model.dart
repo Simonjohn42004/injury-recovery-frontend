@@ -1,17 +1,17 @@
+import 'package:injury_recovery_app/data/models/vomas_task.dart';
+
 class Exercise {
-  final String id;
   final String title;
   final String description;
   final String duration;
-  final String iconAsset; // Or use IconData for simplicity in mock
   final int repetitions;
+  final VomasTask vomasTask; // Add this for navigation
 
-  const Exercise({
-    required this.id,
+  Exercise({
     required this.title,
     required this.description,
     required this.duration,
-    required this.iconAsset,
     required this.repetitions,
+    required this.vomasTask,
   });
 }
